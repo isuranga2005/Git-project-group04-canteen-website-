@@ -1,7 +1,0 @@
-.git
-.github
-.vscode
-.env
-.env.*
-Dockerfile
-.dockerignore
